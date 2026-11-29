@@ -4,6 +4,8 @@
 
 I'm pursuing a B.Tech in **Data Science, Economics & Business at Plaksha University (Class of 2027)**. I'm interested in applying statistics, machine learning, and analytical thinking across different domains to understand complex problems and build practical, reliable solutions.
 
+Joining **Trident** in **January 2027**.
+
 ### Selected work
 
 | Project | What I worked on |
